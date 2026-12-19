@@ -1,0 +1,2 @@
+-- Foundation migration intentionally creates no business tables.
+-- Flyway is enabled and ready for the company/template schema in a later milestone.

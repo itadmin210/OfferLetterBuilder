@@ -1,0 +1,23 @@
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+npm-debug.log*
+
+# Java / Maven
+backend/target/
+generated-documents/
+backend/generated-documents/
+*.class
+
+# Local environment and IDE files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
